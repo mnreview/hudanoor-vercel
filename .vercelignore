@@ -1,0 +1,20 @@
+# Vercel ignore file
+node_modules
+.env.local
+.env
+dist
+build
+*.log
+.DS_Store
+.vscode
+.idea
+
+# Development files
+server.js
+src/api/sheets-server.ts
+package.json.express
+package.json.vercel
+
+# Documentation
+PERFORMANCE_OPTIMIZATION.md
+VERCEL_MIGRATION_GUIDE.md
